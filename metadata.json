@@ -1,0 +1,6 @@
+{
+  "name": "ASKALA",
+  "description": "Setiap Kata Punya Ruang — Platform publikasi tulisan dan literasi digital independen untuk opini, esai, cerpen, puisi, kritik sosial, dan karya sastra.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
